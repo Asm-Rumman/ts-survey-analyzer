@@ -1,0 +1,33 @@
+{
+  "title": "Training feedback (invented sample data)",
+  "questions": [
+    { "column": "role", "label": "Role", "type": "choice" },
+    { "column": "age", "label": "Age", "type": "number" },
+    {
+      "column": "q1_clear",
+      "label": "The trainer explained clearly",
+      "type": "likert",
+      "scale": ["Strongly disagree", "Disagree", "Neutral", "Agree", "Strongly agree"]
+    },
+    {
+      "column": "q2_useful",
+      "label": "The material was useful for my work",
+      "type": "likert",
+      "scale": ["Strongly disagree", "Disagree", "Neutral", "Agree", "Strongly agree"]
+    },
+    {
+      "column": "q3_too_fast",
+      "label": "The training moved too fast",
+      "type": "likert",
+      "reverse": true,
+      "scale": ["Strongly disagree", "Disagree", "Neutral", "Agree", "Strongly agree"]
+    },
+    {
+      "column": "q4_recommend",
+      "label": "I would recommend this training",
+      "type": "likert",
+      "scale": ["Strongly disagree", "Disagree", "Neutral", "Agree", "Strongly agree"]
+    },
+    { "column": "comment", "label": "Comments", "type": "text" }
+  ]
+}
